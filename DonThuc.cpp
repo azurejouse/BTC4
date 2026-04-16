@@ -7,7 +7,7 @@ private:
     int soMu;
 public:
     //Tao lap don thuc
-    DonThuc(double h = 0, int m = 0) {
+    DonThuc(double h = 0, int m = 0){
         heSo = h;
         soMu = m;
     }
